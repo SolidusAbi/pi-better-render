@@ -3,7 +3,7 @@
  *
  *   npm pack → unpack → npm install --omit=dev (no repo, no devDependencies)
  *   + @earendil-works/pi-tui, which pi itself provides at run time
- *   → load the shipped src/pi/math-backend.ts and src/core, render a formula
+ *   → load the shipped src/better-render/math-backend.ts and src/core, render a formula
  *     (from the vendored MathJax bundle) and a CJK table.
  *
  * `pi install` itself is exercised by hand and by better-render's tests; this
@@ -35,7 +35,7 @@ try {
 		check,
 		`
 import assert from "node:assert/strict";
-import ${at("src/pi/math-backend.ts")};
+import ${at("src/better-render/math-backend.ts")};
 import { loadMathJaxSync, mathjaxBundled, rasterize } from ${at("src/core/math/mathjax.ts")};
 import { renderMarkdown } from ${at("src/core/render/markdown.ts")};
 import { noMath } from ${at("src/core/render/context.ts")};

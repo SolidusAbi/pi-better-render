@@ -17,10 +17,10 @@ jobs:
 
       - run: npm ci
       - run: npm run typecheck
-      # pretest rebuilds vendor/ and plugins/claude/lib/ first
+      # pretest rebuilds vendor/ first
       - run: npm test
       - name: Generated files match their sources
-        run: git diff --exit-code -- vendor plugins/claude/lib
+        run: git diff --exit-code -- vendor
       - name: Package contents (npm pack --dry-run --json)
         run: npm run check:pack
       - name: pi tarball runs from a clean install
