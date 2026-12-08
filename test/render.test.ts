@@ -4,10 +4,10 @@ import { test } from "node:test";
 import { visibleWidth } from "@earendil-works/pi-tui";
 import { noMath } from "../src/core/render/context.ts";
 import { lex } from "../src/core/render/lexer.ts";
-import { cacheStats, clearBlockCache, renderMarkdown } from "../src/pi/rich-markdown.ts";
+import { cacheStats, clearBlockCache, renderMarkdown } from "../src/better-render/rich-markdown.ts";
 import { fitColumns } from "../src/core/render/table.ts";
 import { wrap } from "../src/core/render/util.ts";
-import { placeholderRows } from "../src/pi/kitty.ts";
+import { placeholderRows } from "../src/better-render/kitty.ts";
 import { createStyle, plainStyle } from "../src/core/style.ts";
 import { darkTheme } from "./theme.ts";
 

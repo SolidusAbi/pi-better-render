@@ -11,7 +11,7 @@ import {
 	prepareFrame,
 	registerImage,
 	setKittyWriter,
-} from "../src/pi/kitty.ts";
+} from "../src/better-render/kitty.ts";
 
 setKittyWriter(undefined);
 setCellDimensions({ widthPx: 10, heightPx: 20 });

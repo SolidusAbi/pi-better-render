@@ -12,12 +12,12 @@
  */
 import { readFileSync } from "node:fs";
 import { setCellDimensions } from "@earendil-works/pi-tui";
-import { createMathRenderer } from "../src/pi/formula.ts";
-import { installFrameHook } from "../src/pi/kitty.ts";
+import { createMathRenderer } from "../src/better-render/formula.ts";
+import { installFrameHook } from "../src/better-render/kitty.ts";
 import { loadMathJaxSync } from "../src/core/math/mathjax.ts";
 import { noMath } from "../src/core/render/context.ts";
-import { loadMermaid } from "../src/pi/mermaid.ts";
-import { renderMarkdown } from "../src/pi/rich-markdown.ts";
+import { loadMermaid } from "../src/better-render/mermaid.ts";
+import { renderMarkdown } from "../src/better-render/rich-markdown.ts";
 import { setRenderRequester } from "../src/core/state.ts";
 import { createStyle, plainStyle, type ThemeLike } from "../src/core/style.ts";
 import { darkTheme } from "./theme.ts";

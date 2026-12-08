@@ -5,11 +5,11 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { after, type TestContext, test } from "node:test";
 import { setCapabilities, setCellDimensions } from "@earendil-works/pi-tui";
-import { configureTextFonts, FontPendingError, scriptsIn, textFontOptions, textFontStatus } from "../src/pi/cjk-font.ts";
-import { createMathRenderer } from "../src/pi/formula.ts";
-import { setKittyWriter } from "../src/pi/kitty.ts";
+import { configureTextFonts, FontPendingError, scriptsIn, textFontOptions, textFontStatus } from "../src/better-render/cjk-font.ts";
+import { createMathRenderer } from "../src/better-render/formula.ts";
+import { setKittyWriter } from "../src/better-render/kitty.ts";
 import { loadMathJaxSync } from "../src/core/math/mathjax.ts";
-import { renderMarkdown } from "../src/pi/rich-markdown.ts";
+import { renderMarkdown } from "../src/better-render/rich-markdown.ts";
 import { setRenderRequester, state } from "../src/core/state.ts";
 import { plainStyle } from "../src/core/style.ts";
 

@@ -6,7 +6,7 @@ import {
 } from "@earendil-works/pi-tui";
 import { codeButtonText } from "../src/core/render/code-action.ts";
 import { noMath } from "../src/core/render/context.ts";
-import { RichMarkdown } from "../src/pi/rich-markdown.ts";
+import { RichMarkdown } from "../src/better-render/rich-markdown.ts";
 import { plainStyle } from "../src/core/style.ts";
 
 class FakeTerminal implements Terminal {

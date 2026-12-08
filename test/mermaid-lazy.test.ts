@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { noMath } from "../src/core/render/context.ts";
-import { depsDir, loadMermaid, mermaidEngine } from "../src/pi/mermaid.ts";
-import { renderMarkdown } from "../src/pi/rich-markdown.ts";
+import { depsDir, loadMermaid, mermaidEngine } from "../src/better-render/mermaid.ts";
+import { renderMarkdown } from "../src/better-render/rich-markdown.ts";
 import { setRenderRequester, state } from "../src/core/state.ts";
 import { plainStyle } from "../src/core/style.ts";
 

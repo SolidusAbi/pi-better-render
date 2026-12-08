@@ -1,11 +1,11 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { setCapabilities, setCellDimensions, stripTerminalSequences } from "@earendil-works/pi-tui";
-import { installCopyHook, rememberFormulaSource, selectionWithFormulas, type SelectionHost } from "../src/pi/copy.ts";
-import { createMathRenderer } from "../src/pi/formula.ts";
-import { placeholderRows, setKittyWriter } from "../src/pi/kitty.ts";
+import { installCopyHook, rememberFormulaSource, selectionWithFormulas, type SelectionHost } from "../src/better-render/copy.ts";
+import { createMathRenderer } from "../src/better-render/formula.ts";
+import { placeholderRows, setKittyWriter } from "../src/better-render/kitty.ts";
 import { loadMathJaxSync } from "../src/core/math/mathjax.ts";
-import { renderMarkdown } from "../src/pi/rich-markdown.ts";
+import { renderMarkdown } from "../src/better-render/rich-markdown.ts";
 import { plainStyle } from "../src/core/style.ts";
 
 const DISPLAY = 0x300001;

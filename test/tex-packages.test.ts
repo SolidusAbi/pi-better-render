@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 
 process.env.PI_BETTER_RENDER_TEX_PACKAGES = "ams, mathtools, nosuchpackage";
-await import("../src/pi/math-backend.ts");
+await import("../src/better-render/math-backend.ts");
 const { formulaSvg, loadMathJaxSync, MathError, mathjaxPackages, texPackagesStatus } = await import("../src/core/math/mathjax.ts");
 loadMathJaxSync();
 

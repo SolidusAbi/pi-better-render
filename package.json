@@ -24,17 +24,17 @@
     "url": "https://github.com/JeffeyChou/pi-better-render/issues"
   },
   "type": "module",
-  "main": "./src/pi/index.ts",
+  "main": "./src/better-render/index.ts",
   "files": [
     "src/core",
-    "src/pi",
+    "src/better-render",
     "vendor",
     "README.md",
     "LICENSE"
   ],
   "pi": {
     "extensions": [
-      "./src/pi/index.ts"
+      "./src/better-render/index.ts"
     ],
     "video": "https://cdn.jsdelivr.net/gh/JeffeyChou/pi-better-render@main/assets/demo.mp4",
     "image": "https://cdn.jsdelivr.net/gh/JeffeyChou/pi-better-render@main/assets/demo.gif"

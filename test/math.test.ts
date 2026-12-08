@@ -3,12 +3,12 @@ import { spawnSync } from "node:child_process";
 import { existsSync } from "node:fs";
 import { test } from "node:test";
 import { setCapabilities, setCellDimensions, visibleWidth } from "@earendil-works/pi-tui";
-import { configureTextFonts } from "../src/pi/cjk-font.ts";
-import { createMathRenderer } from "../src/pi/formula.ts";
-import { deleteImages, installFrameHook, placeholderRows, prepareFrame, registerImage, setKittyWriter, transmitSequence } from "../src/pi/kitty.ts";
+import { configureTextFonts } from "../src/better-render/cjk-font.ts";
+import { createMathRenderer } from "../src/better-render/formula.ts";
+import { deleteImages, installFrameHook, placeholderRows, prepareFrame, registerImage, setKittyWriter, transmitSequence } from "../src/better-render/kitty.ts";
 import { formulaSvg, loadMathJaxSync, MathError, mathjaxPackages, rasterize, resolveTexPackages } from "../src/core/math/mathjax.ts";
-import { renderMarkdown } from "../src/pi/rich-markdown.ts";
-import { containsRenderArtifacts, sanitizeMessages, stripRenderArtifacts } from "../src/pi/sanitize.ts";
+import { renderMarkdown } from "../src/better-render/rich-markdown.ts";
+import { containsRenderArtifacts, sanitizeMessages, stripRenderArtifacts } from "../src/better-render/sanitize.ts";
 import { plainStyle } from "../src/core/style.ts";
 import { state } from "../src/core/state.ts";
 

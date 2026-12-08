@@ -3,7 +3,7 @@ import { test } from "node:test";
 import { visibleWidth, type TuiMouseEvent } from "@earendil-works/pi-tui";
 import { noMath } from "../src/core/render/context.ts";
 import { codeButtonText, codeButtonWidth } from "../src/core/render/code-action.ts";
-import { RichMarkdown } from "../src/pi/rich-markdown.ts";
+import { RichMarkdown } from "../src/better-render/rich-markdown.ts";
 import { plainStyle } from "../src/core/style.ts";
 
 const base = { style: plainStyle(), math: noMath, streaming: false, paddingX: 1 };
